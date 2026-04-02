@@ -1,0 +1,20 @@
+# PiKVM Targets Configuration
+# Add your PiKVM devices here
+
+targets:
+  # Example: Help desk workstation
+  helpdesk:
+    url: https://192.168.1.101
+    username: admin
+    password: admin
+    description: "Help desk workstation - ServiceNow, AD"
+    max_steps: 50
+    read_only: false
+
+  # Example: Read-only monitoring
+  # monitoring:
+  #   url: https://192.168.1.102
+  #   username: admin
+  #   password: admin
+  #   description: "Monitoring dashboards"
+  #   read_only: true
